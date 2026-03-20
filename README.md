@@ -1,2 +1,3 @@
-# super-web-app-qbvu
-Automated issue comment bot repository
+# Super Web App Qbvu
+
+Automated issue comment bot repository.
